@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+assets/
+.env
+.env.*
+!.env.example
+.DS_Store
+CLAUDE.md
+GUIDE.md
+PLAN.md
